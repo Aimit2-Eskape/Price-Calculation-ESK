@@ -1,0 +1,12 @@
+{
+    "CRS.FileNamePattern": "<ObjectNameShort>.al",
+    "CRS.FileNamePatternExtensions": "<ObjectNameShort>.al",
+    "CRS.FileNamePatternPageCustomizations": "<ObjectNameShort>.<ObjectTypeShortPascalCase>.al",
+   
+    "al.enableCodeAnalysis": true,
+    "al.codeAnalyzers": [
+        "${CodeCop}",
+        "${PerTenantExtensionCop}"
+    ],
+    "al.ruleSetPath": "custom.ruleset.json"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "12a77f7f-cc9f-4d87-b57b-9939f391b75f",
+  "name": "ESKPriceCalculation",
+  "publisher": "Eskape",
+  "version": "1.0.0.5",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "26.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 90010,
+      "to": 90030
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.1",
+  "features": [
+    "TranslationFile"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+    "name" :"TECHMO Rules",
+    "description": "These rules must be respected by all the AL code written within the company.",
+    "rules":[        
+        {
+            "id": "AA0215",
+            "action" : "None"
+        }
+    ]
+}

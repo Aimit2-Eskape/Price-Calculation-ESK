@@ -1,0 +1,1953 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="fr-FR" original="ESKPriceCalculation">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 2277683799 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Line Discount</source>
+          <target state="translated">Remise ligne achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - NamedType 1327832897" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 cannot be after %2</source>
+          <target state="translated">%1 ne peut pas être postérieur(e) à %2</target>
+          <note from="Developer" annotates="general" priority="2">%1 and %2</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - NamedType Text000Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - NamedType 1196336482" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The combination of Item No %1, Vendor No. %2,Starting Date %3,Currrency %4,Variant %5,Unit of measure %6,Minimum Quantity %7, already exists.</source>
+          <target state="translated">L'enregistrement N° article: %1 ,N° fournisseur: %2 ,Date début: %3, Code devise: %4, Code variant: %5 ,Code unité: %6, Quantité minimum: %7 existe déja.</target>
+          <note from="Developer" annotates="general" priority="2">%1, %2, %3, %4, %5, %6, %7</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - NamedType Text001Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - Field 4198939294 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency Code</source>
+          <target state="translated">Code devise</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Field Currency Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - Field 458406397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ending Date</source>
+          <target state="translated">Date fin</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Field Ending Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target state="translated">N° Séquence</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <target state="translated">N° article</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - Field 2702998682 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Discount %</source>
+          <target state="translated">% remise ligne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Field Line Discount % - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - Field 67248183 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Minimum Quantity</source>
+          <target state="translated">Quantité minimale</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Field Minimum Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - Field 460889064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date</source>
+          <target state="translated">Date début</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Field Starting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - Field 2385270358 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit of Measure Code</source>
+          <target state="translated">Code unité</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Field Unit of Measure Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - Field 3450651614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Variant Code</source>
+          <target state="translated">Code variante</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Field Variant Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2277683799 - Field 1527594213 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor No.</source>
+          <target state="translated">N° fournisseur</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Line Discount ESK - Field Vendor No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Price ESK</source>
+          <target state="translated">Prix achat ESK</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - NamedType 1327832897" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 cannot be after %2</source>
+          <target state="translated">%1 ne peut pas être postérieur(e) à %2</target>
+          <note from="Developer" annotates="general" priority="2">%1 and %2</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - NamedType Text000Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - NamedType 1196336482" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The combination of Item No %1, Vendor No. %2,Starting Date %3,Currrency %4,Variant %5,Unit of measure %6,Minimum Quantity %7, already exists.</source>
+          <target state="translated">L'enregistrement N° article: %1 ,N° fournisseur: %2 ,Date début: %3, Code devise: %4, Code variant: %5 ,Code unité: %6, Quantité minimum: %7 existe déja.</target>
+          <note from="Developer" annotates="general" priority="2">%1, %2, %3, %4, %5, %6, %7, %8, %9</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - NamedType Text001Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Field 4198939294 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency Code</source>
+          <target state="translated">Code devise</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Field Currency Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Field 4187992892 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Direct Unit Cost</source>
+          <target state="translated">Coût unitaire direct</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Field Direct Unit Cost - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Field 458406397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ending Date</source>
+          <target state="translated">Date fin</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Field Ending Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target state="translated">N° séquence</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <target state="translated">N° article</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Field 67248183 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Minimum Quantity</source>
+          <target state="translated">Quantité minimale</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Field Minimum Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Field 460889064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date</source>
+          <target state="translated">Date début</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Field Starting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Field 2385270358 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit of Measure Code</source>
+          <target state="translated">Code unité</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Field Unit of Measure Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Field 3450651614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Variant Code</source>
+          <target state="translated">Code variante</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Field Variant Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1427756765 - Field 1527594213 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor No.</source>
+          <target state="translated">N° fournisseur</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Purchase Price ESK - Field Vendor No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Line Discount ESK</source>
+          <target state="translated">Remise ligne vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - NamedType 1327832897" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 cannot be after %2</source>
+          <target state="translated">%1 ne peut pas être postérieur(e) à %2</target>
+          <note from="Developer" annotates="general" priority="2">%1 and %2</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - NamedType Text000Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - NamedType 1196336482" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 must be blank.</source>
+          <target state="translated">%1 doit être blanc.</target>
+          <note from="Developer" annotates="general" priority="2">%1 </note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - NamedType Text001Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - NamedType 3779895200" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You can only change the %1 and %2 from the Campaign Card when %3 = %4.</source>
+          <target state="translated">Vous ne pouvez modifier les valeurs %1 et %2 des champs de la fiche campagne que lorsque %3 = %4.</target>
+          <note from="Developer" annotates="general" priority="2">%1 and %2 are Starting Date and Ending Date, %3 is Sales Type and %4 is Campaign</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - NamedType Text003Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - NamedType 3140410629" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The combination of Item No %1, Sales Type %2,Sales code %3,Starting Date %4,Currrency %5,Variant %6,Unit of measure %7,Minimum Quantity %8, already exists.</source>
+          <target state="translated">L'enregistrement N° article: %1 , Type vente: %2 , Code vente: %3 ,Date début: %4, Code devise: %5, Code variant: %6 ,Code unité: %7, Quantité minimum: %8 existe déja.</target>
+          <note from="Developer" annotates="general" priority="2">%1, %2, %3, %4, %5, %6, %7, %8, %9</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - NamedType Text004Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <target state="translated">Code</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 4198939294 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency Code</source>
+          <target state="translated">Code devise</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Currency Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 458406397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ending Date</source>
+          <target state="translated">Date fin</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Ending Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target state="translated">N° séquence</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 2702998682 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Discount %</source>
+          <target state="translated">% remise ligne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Line Discount % - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 67248183 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Minimum Quantity</source>
+          <target state="translated">Quantité minimum</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Minimum Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 231418639 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Code</source>
+          <target state="translated">Code vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Sales Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 1406664548 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Type</source>
+          <target state="translated">Type vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Sales Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 460889064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date</source>
+          <target state="translated">Date début</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Starting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 1878130204 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Type</source>
+          <target state="translated">Type</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 2385270358 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit of Measure Code</source>
+          <target state="translated">Code unité</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Unit of Measure Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1216813954 - Field 3450651614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Variant Code</source>
+          <target state="translated">Code variante</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Line Discount ESK - Field Variant Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Price EK</source>
+          <target state="translated">Prix vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - NamedType 1327832897" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 cannot be after %2</source>
+          <target state="translated">%1 ne peut pas être postérieur(e) à %2</target>
+          <note from="Developer" annotates="general" priority="2">%1 and %2</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - NamedType Text000Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - NamedType 1196336482" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 must be blank.</source>
+          <target state="translated">%1 doit être blanc.</target>
+          <note from="Developer" annotates="general" priority="2">%1 </note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - NamedType Text001Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - NamedType 1753513791" size-unit="char" translate="yes" xml:space="preserve">
+          <source>If Sales Type = %1, then you can only change Starting Date and Ending Date from the Campaign Card.</source>
+          <target state="translated">Si Type vente = %1, vous pouvez uniquement modifier Date de début et Date de fin à partir de la fiche campagne.</target>
+          <note from="Developer" annotates="general" priority="2">%1 is Sales Type</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - NamedType Text002Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - NamedType 3779895200" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The combination of Item No %1, Sales Type %2,Sales code %3,Starting Date %4,Currrency %5,Variant %6,Unit of measure %7,Minimum Quantity %8, already exists.</source>
+          <target state="translated">L'enregistrement N° article: %1 , Type vente: %2 , Code vente: %3 ,Date début: %4, Code devise: %5, Code variant: %6 ,Code unité: %7, Quantité minimum: %8 existe déja.</target>
+          <note from="Developer" annotates="general" priority="2">%1, %2, %3, %4, %5, %6, %7, %8, %9</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - NamedType Text003Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 3222158277 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Allow Invoice Disc.</source>
+          <target state="translated">Remise facture autorisée</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Allow Invoice Disc. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 1002060992 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Allow Line Disc.</source>
+          <target state="translated">Autoriser remise ligne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Allow Line Disc. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 2500823165 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Coupled to Dynamics 365 Sales</source>
+          <target state="translated">Couplé à Dynamics 365 Sales</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Coupled to CRM - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 3774928044 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Coupled to Dynamics 365 Sales</source>
+          <target state="translated">Couplé à Dynamics 365 Sales</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Coupled to Dataverse - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 4198939294 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency Code</source>
+          <target state="translated">Code devise</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Currency Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 458406397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ending Date</source>
+          <target state="translated">Date fin</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Ending Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target state="translated">N° séquence</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <target state="translated">N° article</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 67248183 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Minimum Quantity</source>
+          <target state="translated">Quantité minimum</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Minimum Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 3425905091 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Price Includes VAT</source>
+          <target state="translated">Prix TTC</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Price Includes VAT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 231418639 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Code</source>
+          <target state="translated">Code vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Sales Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 1406664548 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Type</source>
+          <target state="translated">Type vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Sales Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 460889064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date</source>
+          <target state="translated">Date début</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Starting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 2385270358 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit of Measure Code</source>
+          <target state="translated">Code unité</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Unit of Measure Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 2937233469 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Price</source>
+          <target state="translated">Prix unitaire</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Unit Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 3450651614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Variant Code</source>
+          <target state="translated">Code variante</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field Variant Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1657763620 - Field 1232104226 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Bus. Posting Gr. (Price)</source>
+          <target state="translated">Gpe compta. marché TVA (prix)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Sales Price ESK - Field VAT Bus. Posting Gr. (Price) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3846109968 - NamedType 3959313700" size-unit="char" translate="yes" xml:space="preserve">
+          <source>does not match sales line discount type.</source>
+          <target state="translated">ne correspond pas au type de remise ligne vente.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit CopyFromToPriceListLine ESK - NamedType NotMatchSalesLineDiscTypeErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1029492395 - NamedType 1327832897" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 is less than %2 in the %3.</source>
+          <target state="translated">%1 est inférieur(e) à %2 dans le/la %3.</target>
+          <note from="Developer" annotates="general" priority="2"> %1, %2, %3</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Purch. Price Calc. Mgt. ESK - NamedType Text000Lbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1029492395 - NamedType 1196336482" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The %1 in the %2 must be same as in the %3.</source>
+          <target state="translated">Le %1 de %2  doit être identique au %3.</target>
+          <note from="Developer" annotates="general" priority="2">%1, %2, %3</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Purch. Price Calc. Mgt. ESK - NamedType Text001Lbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2101652717 - NamedType 3632463801" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The table passed as a parameter must be temporary.</source>
+          <target state="translated">La table transmise comme paramètre doit être temporaire.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Sales Price Calc. Mgt. ESK - NamedType TempTableErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2101652717 - NamedType 1327832897" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 is less than %2 in the %3.</source>
+          <target state="translated">%1 est inférieur(e) à %2 dans le/la %3.</target>
+          <note from="Developer" annotates="general" priority="2">%1 is the first date, %2 is the second date, %3 is the table name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Sales Price Calc. Mgt. ESK - NamedType Text000Lbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2101652717 - NamedType 1196336482" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The %1 in the %2 must be same as in the %3.</source>
+          <target state="translated">Le %1 de %2  doit être identique au %3.</target>
+          <note from="Developer" annotates="general" priority="2">%1 is the field name, %2 is the first table name, %3 is the second table name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Sales Price Calc. Mgt. ESK - NamedType Text001Lbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2101652717 - NamedType 3797269194" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prices including VAT cannot be calculated when %1 is %2.</source>
+          <target state="translated">Les prix TTC ne peuvent pas être calculés quand %1 est identique à %2.</target>
+          <note from="Developer" annotates="general" priority="2">%1 is the field name, %2 is the field value</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Sales Price Calc. Mgt. ESK - NamedType Text010Lbl</note>
+        </trans-unit>
+        <trans-unit id="Page 698738007 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Get Purchase Line Disc.</source>
+          <target state="translated">Extraire rem. ligne achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Line Disc. ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 698738007 - Control 4198939294 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the currency code for the purchase line discount price.</source>
+          <target state="translated">Spécifie le code devise du montant de la remise ligne achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Line Disc. ESK - Control Currency Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 698738007 - Control 458406397 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date to which the purchase line discount is valid.</source>
+          <target state="translated">Spécifie la date jusqu'à laquelle la remise ligne achat est valable.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Line Disc. ESK - Control Ending Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 698738007 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the item that the purchase line discount applies to.</source>
+          <target state="translated">Spécifie le numéro de l'article auquel s'applique la remise ligne achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Line Disc. ESK - Control Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 698738007 - Control 2702998682 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the discount percentage to use to calculate the purchase line discount.</source>
+          <target state="translated">Spécifie le pourcentage remise à utiliser pour calculer la remise ligne achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Line Disc. ESK - Control Line Discount % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 698738007 - Control 67248183 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the minimum quantity of the item that you must buy from the vendor in order to receive the purchase line discount.</source>
+          <target state="translated">Spécifie la quantité minimum d'article que vous devez acheter auprès du fournisseur pour obtenir la remise ligne achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Line Disc. ESK - Control Minimum Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 698738007 - Control 460889064 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date from which the purchase line discount is valid.</source>
+          <target state="translated">Spécifie la date d'entrée en vigueur de la remise ligne achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Line Disc. ESK - Control Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 698738007 - Control 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how each unit of the item or resource is measured, such as in pieces or hours. By default, the value in the Base Unit of Measure field on the item or resource card is inserted.</source>
+          <target state="translated">Spécifie la manière dont chaque unité de l’article ou de la ressource est mesurée, par exemple en unités ou en heures. Par défaut, la valeur du champ Unité de base de la fiche article ou ressource est insérée.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Line Disc. ESK - Control Unit of Measure Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 698738007 - Control 3450651614 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the variant of the item on the line.</source>
+          <target state="translated">Indique la variante de l’article sur la ligne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Line Disc. ESK - Control Variant Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 698738007 - Control 1527594213 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the vendor who offers the line discount on the item.</source>
+          <target state="translated">Spécifie le numéro du fournisseur qui propose la remise ligne sur l'article.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Line Disc. ESK - Control Vendor No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2660666863 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Get Purchase Price</source>
+          <target state="translated">Extraire prix achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Price ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2660666863 - Control 4198939294 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the currency code of the purchase price.</source>
+          <target state="translated">Spécifie le code devise du prix d'achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Price ESK - Control Currency Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2660666863 - Control 4187992892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the cost of one unit of the selected item or resource.</source>
+          <target state="translated">Spécifie le coût unitaire d'une ressource ou d'un article sélectionné.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Price ESK - Control Direct Unit Cost - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2660666863 - Control 458406397 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date to which the purchase price is valid.</source>
+          <target state="translated">Spécifie la date limite de validité du prix d'achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Price ESK - Control Ending Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2660666863 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the item that the purchase price applies to.</source>
+          <target state="translated">Spécifie le numéro de l'article auquel s'applique le prix d'achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Price ESK - Control Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2660666863 - Control 67248183 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the minimum quantity of the item that you must buy from the vendor in order to get the purchase price.</source>
+          <target state="translated">Spécifie la quantité minimum d'article que vous devez acheter auprès du fournisseur afin d'obtenir le prix d'achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Price ESK - Control Minimum Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2660666863 - Control 460889064 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date from which the purchase price is valid.</source>
+          <target state="translated">Spécifie la date de début de validité du prix d'achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Price ESK - Control Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2660666863 - Control 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how each unit of the item or resource is measured, such as in pieces or hours. By default, the value in the Base Unit of Measure field on the item or resource card is inserted.</source>
+          <target state="translated">Spécifie la manière dont chaque unité de l’article ou de la ressource est mesurée, par exemple en unités ou en heures. Par défaut, la valeur du champ Unité de base de la fiche article ou ressource est insérée.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Price ESK - Control Unit of Measure Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2660666863 - Control 3450651614 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the variant of the item on the line.</source>
+          <target state="translated">Indique la variante de l’article sur la ligne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Price ESK - Control Variant Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2660666863 - Control 1527594213 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the vendor who offers the line discount on the item.</source>
+          <target state="translated">Spécifie le numéro du fournisseur qui propose la remise ligne sur l'article.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Purchase Price ESK - Control Vendor No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Get Sales Line Disc.</source>
+          <target state="translated">Extraire rem. ligne vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies one of two values, depending on the value in the Type field.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 4198939294 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the currency code of the sales line discount price.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Currency Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 458406397 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date to which the sales line discount is valid.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Ending Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 2702998682 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the discount percentage to use to calculate the sales line discount.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Line Discount % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 67248183 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the minimum quantity that the customer must purchase in order to gain the agreed discount.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Minimum Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 231418639 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies one of the following values, depending on the value in the Sales Type field.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Sales Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 1406664548 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sales type of the sales line discount. The sales type defines whether the sales price is for an individual customer, customer discount group, all customers, or for a campaign.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Sales Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 460889064 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date from which the sales line discount is valid.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 1878130204 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the type of item that the sales discount line is valid for. That is, either an item or an item discount group.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how each unit of the item or resource is measured, such as in pieces or hours. By default, the value in the Base Unit of Measure field on the item or resource card is inserted.</source>
+          <target state="translated">Spécifie la manière dont chaque unité de l’article ou de la ressource est mesurée, par exemple en unités ou en heures. Par défaut, la valeur du champ Unité de base de la fiche article ou ressource est insérée.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Unit of Measure Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1398498474 - Control 3450651614 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the variant of the item on the line.</source>
+          <target state="translated">Indique la variante de l’article sur la ligne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Line Disc. ESK - Control Variant Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Get Sales Price</source>
+          <target state="translated">Extraire prix vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 3222158277 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if an invoice discount will be calculated when the sales price is offered.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Allow Invoice Disc. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 1002060992 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if a line discount will be calculated when the sales price is offered.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Allow Line Disc. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 4198939294 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the code for the currency of the sales price.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Currency Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 458406397 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the calendar date when the sales price agreement ends.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Ending Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the item for which the sales price is valid.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 67248183 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the minimum sales quantity required to warrant the sales price.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Minimum Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 3425905091 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if the sales price includes VAT.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Price Includes VAT - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 231418639 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the code that belongs to the Sales Type.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Sales Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 1406664548 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sales price type, which defines whether the price is for an individual, group, all customers, or a campaign.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Sales Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 460889064 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date from which the sales price is valid.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how each unit of the item or resource is measured, such as in pieces or hours. By default, the value in the Base Unit of Measure field on the item or resource card is inserted.</source>
+          <target state="translated">Spécifie la manière dont chaque unité de l’article ou de la ressource est mesurée, par exemple en unités ou en heures. Par défaut, la valeur du champ Unité de base de la fiche article ou ressource est insérée.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Unit of Measure Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 2937233469 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the price of one unit of the item or resource. You can enter a price manually or have it entered according to the Price/Profit Calculation field on the related card.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Unit Price - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 3450651614 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the variant of the item on the line.</source>
+          <target state="translated">Indique la variante de l’article sur la ligne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control Variant Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4000125962 - Control 1232104226 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the VAT business posting group for customers for whom you want the sales price (which includes VAT) to apply.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Get Sales Price ESK - Control VAT Bus. Posting Gr. (Price) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Line Discounts ESK</source>
+          <target state="translated">Remises ligne achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 4198939294 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the currency code of the purchase line discount price.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control Currency Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 458406397 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date to which the purchase line discount is valid.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control Ending Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the item that the purchase line discount applies to.</source>
+          <target state="translated">Spécifie le numéro de l'article auquel s'applique la remise ligne achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 2702998682 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the discount percentage that is granted for the item on the line.</source>
+          <target state="translated">Spécifie le pourcentage de remise ligne accordé pour l'article de la ligne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control Line Discount % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 67248183 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the minimum quantity of the item that you must buy from the vendor in order to receive the purchase line discount.</source>
+          <target state="translated">Spécifie la quantité minimum d'article que vous devez acheter auprès du fournisseur pour obtenir la remise ligne achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control Minimum Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 460889064 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date from which the purchase line discount is valid.</source>
+          <target state="translated">Spécifie la date d'entrée en vigueur de la remise ligne achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how each unit of the item or resource is measured, such as in pieces or hours. By default, the value in the Base Unit of Measure field on the item or resource card is inserted.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control Unit of Measure Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 3450651614 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the variant of the item on the line.</source>
+          <target state="translated">Indique la variante de l’article sur la ligne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control Variant Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 1527594213 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the vendor who offers the line discount on the item.</source>
+          <target state="translated">Spécifie le numéro du fournisseur qui propose la remise ligne sur l'article.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control Vendor No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target state="translated">Général</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 2215912159 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which purchase line discounts to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control ItemNoFilterCtrl - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 2215912159 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No. Filter</source>
+          <target state="translated">Filtre n° article</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control ItemNoFilterCtrl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 3514678344 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which purchase line discounts to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control StartingDateFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 3514678344 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date Filter</source>
+          <target state="translated">Filtre date début</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control StartingDateFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 4291707163 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which purchase line discounts display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control VendNoFilterCtrl - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2123302218 - Control 4291707163 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor No. Filter</source>
+          <target state="translated">Filtre n° fournisseur</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Line Discounts ESK - Control VendNoFilterCtrl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Prices</source>
+          <target state="translated">Prix achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - NamedType 3750166581" size-unit="char" translate="yes" xml:space="preserve">
+          <source>More than one vendor uses these purchase prices. To copy prices, the Vendor No. Filter field must contain one vendor only.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - NamedType MultipleVendorsSelectedErr</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - NamedType 4066326107" size-unit="char" translate="yes" xml:space="preserve">
+          <source>There is no %1 within the filter %2.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2">%1: Field(Code), %2: GetFilter(Code)</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - NamedType NoDataWithinFilterErr</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 4198939294 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the currency code of the purchase price.</source>
+          <target state="translated">Spécifie le code devise du prix d'achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control Currency Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 4187992892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the cost of one unit of the selected item or resource.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control Direct Unit Cost - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 458406397 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date to which the purchase price is valid.</source>
+          <target state="translated">Spécifie la date limite de validité du prix d'achat.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control Ending Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the item that the purchase price applies to.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 67248183 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the minimum quantity of the item that you must buy from the vendor in order to get the purchase price.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control Minimum Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 460889064 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date from which the purchase price is valid.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how each unit of the item or resource is measured, such as in pieces or hours. By default, the value in the Base Unit of Measure field on the item or resource card is inserted.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control Unit of Measure Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 3450651614 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the variant of the item on the line.</source>
+          <target state="translated">Indique la variante de l’article sur la ligne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control Variant Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 1527594213 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the vendor who offers the line discount on the item.</source>
+          <target state="translated">Spécifie le numéro du fournisseur qui propose la remise ligne sur l'article.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control Vendor No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target state="translated">Général</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 1098821567 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which purchase prices to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control ItemNoFIlterCtrl - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 1098821567 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No. Filter</source>
+          <target state="translated">Filtre n° article</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control ItemNoFIlterCtrl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 3514678344 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which purchase prices to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control StartingDateFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 3514678344 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date Filter</source>
+          <target state="translated">Filtre date début</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control StartingDateFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 4291707163 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which purchase prices display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control VendNoFilterCtrl - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Control 4291707163 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor No. Filter</source>
+          <target state="translated">Filtre n° fournisseur</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Control VendNoFilterCtrl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Action 3183814845 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select prices and press OK to copy them to Vendor No.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Action CopyPrices - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Action 3183814845 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Copy Prices</source>
+          <target state="translated">Copier prix</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Action CopyPrices - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4001368636 - Action 3383493608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source>
+          <target state="translated">Traitement</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Purchase Prices ESK - Action Category_Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Line Discounts</source>
+          <target state="translated">Remises ligne vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All Customers</source>
+          <target state="translated">Tous les clients</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies one of two values, depending on the value in the Type field.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 4198939294 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the currency code of the sales line discount price.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Currency Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 458406397 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date to which the sales line discount is valid.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Ending Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 2702998682 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the discount percentage that is granted for the item on the line.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Line Discount % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 67248183 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the minimum quantity that the customer must purchase in order to gain the agreed discount.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Minimum Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 231418639 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies one of the following values, depending on the value in the Sales Type field.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Sales Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 1406664548 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sales type of the sales line discount. The sales type defines whether the sales price is for an individual customer, customer discount group, all customers, or for a campaign.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Sales Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 803860215 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies one of the following values, depending on the value in the Sales Type field.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control SalesCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 3328629292 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sales type of the sales line discount. The sales type defines whether the sales price is for an individual customer, customer discount group, all customers, or for a campaign.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control SalesType - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 460889064 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date from which the sales line discount is valid.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 1878130204 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the type of item that the sales discount line is valid for. That is, either an item or an item discount group.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how each unit of the item or resource is measured, such as in pieces or hours. By default, the value in the Base Unit of Measure field on the item or resource card is inserted.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Unit of Measure Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 3450651614 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the variant of the item on the line.</source>
+          <target state="translated">Indique la variante de l’article sur la ligne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Variant Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 284195533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filters</source>
+          <target state="translated">Filtres</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control Filters - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 2086453362 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales line discounts to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control FilterDescription - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target state="translated">Général</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 1868598136 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales line discounts to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control CodeFilterCtrl - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 1868598136 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code Filter</source>
+          <target state="translated">Filtre code</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control CodeFilterCtrl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 294860311 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales line discounts to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control ItemTypeFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 294860311 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Type Filter</source>
+          <target state="translated">Filtre type</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control ItemTypeFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 294860311 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item,Item Discount Group,None</source>
+          <target state="translated">Article,Groupe rem. article,Aucun</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control ItemTypeFilter - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 3233965480 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales line discounts to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control SalesCodeFilterCtrl - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 3233965480 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Code Filter</source>
+          <target state="translated">Filtre code vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control SalesCodeFilterCtrl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 2170391186 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales line discounts to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control SalesCodeFilterCtrl2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 2170391186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency Code Filter</source>
+          <target state="translated">Filtre code devise</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control SalesCodeFilterCtrl2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 2888032116 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales line discounts to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control SalesTypeFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 2888032116 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Type Filter</source>
+          <target state="translated">Filtre type vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control SalesTypeFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 3514678344 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales line discounts to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control StartingDateFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Control 3514678344 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date Filter</source>
+          <target state="translated">Filtre date début</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Control StartingDateFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Action 1553741435 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clear filter.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Action ClearFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Action 1553741435 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clear Filter</source>
+          <target state="translated">Effacer le filtre</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Action ClearFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Action 3559299452 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply the filter.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Action SalesLineDiscountsFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Action 3559299452 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filter</source>
+          <target state="translated">Filtrer</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Action SalesLineDiscountsFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2614941367 - Action 3383493608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source>
+          <target state="translated">Traitement</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Line Discounts ESK - Action Category_Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Prices</source>
+          <target state="translated">Prix vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - NamedType 3067181192" size-unit="char" translate="yes" xml:space="preserve">
+          <source>To copy sales prices, The Sales Type Filter field must contain Customer.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - NamedType IncorrectSalesTypeToCopyPricesErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - NamedType 601573949" size-unit="char" translate="yes" xml:space="preserve">
+          <source>More than one customer uses these sales prices. To copy prices, the Sales Code Filter field must contain one customer only.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - NamedType MultipleCustomersSelectedErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All Customers</source>
+          <target state="translated">Tous les clients</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No %1 within the filter %2.</source>
+          <target state="translated">Il n'y a pas de %1 dans le filtre %2.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 3222158277 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if an invoice discount will be calculated when the sales price is offered.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Allow Invoice Disc. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 1002060992 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if a line discount will be calculated when the sales price is offered.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Allow Line Disc. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 4198939294 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the code for the currency of the sales price.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Currency Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 458406397 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the calendar date when the sales price agreement ends.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Ending Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the item for which the sales price is valid.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 67248183 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the minimum sales quantity required to warrant the sales price.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Minimum Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 3425905091 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if the sales price includes VAT.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Price Includes VAT - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 231418639 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the code that belongs to the Sales Type.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Sales Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 1406664548 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sales price type, which defines whether the price is for an individual, group, all customers, or a campaign.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Sales Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 460889064 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date from which the sales price is valid.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how each unit of the item or resource is measured, such as in pieces or hours. By default, the value in the Base Unit of Measure field on the item or resource card is inserted.</source>
+          <target state="translated">Spécifie la manière dont chaque unité de l’article ou de la ressource est mesurée, par exemple en unités ou en heures. Par défaut, la valeur du champ Unité de base de la fiche article ou ressource est insérée.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Unit of Measure Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 2937233469 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the price of one unit of the item or resource. You can enter a price manually or have it entered according to the Price/Profit Calculation field on the related card.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Unit Price - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 3450651614 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the variant of the item on the line.</source>
+          <target state="translated">Indique la variante de l’article sur la ligne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Variant Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 1232104226 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the VAT business posting group for customers for whom you want the sales price (which includes VAT) to apply.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control VAT Bus. Posting Gr. (Price) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 284195533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filters</source>
+          <target state="translated">Filtres</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control Filters - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 2086453362 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales prices to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control FilterDescription - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target state="translated">Général</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 311356157 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales prices to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control CurrencyCodeFilterCtrl - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 311356157 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency Code Filter</source>
+          <target state="translated">Filtre code devise</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control CurrencyCodeFilterCtrl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 2215912159 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales prices to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control ItemNoFilterCtrl - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 2215912159 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No. Filter</source>
+          <target state="translated">Filtre n° article</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control ItemNoFilterCtrl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 3233965480 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales prices to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control SalesCodeFilterCtrl - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 3233965480 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Code Filter</source>
+          <target state="translated">Filtre code vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control SalesCodeFilterCtrl - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 2888032116 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales prices to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control SalesTypeFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 2888032116 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Type Filter</source>
+          <target state="translated">Filtre type vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control SalesTypeFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 3514678344 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter for which sales prices to display.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control StartingDateFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 3514678344 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date Filter</source>
+          <target state="translated">Filtre date début</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control StartingDateFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Control 1367528460 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies system id to provide OData capabilities.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Control SystemId - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Action 1553741435 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clear filter.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Action ClearFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Action 1553741435 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clear Filter</source>
+          <target state="translated">Effacer le filtre</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Action ClearFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Action 3183814845 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select prices and press OK to copy them to Customer No.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Action CopyPrices - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Action 3183814845 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Copy Prices</source>
+          <target state="translated">Copier prix</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Action CopyPrices - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Action 1772553762 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply the filter.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Action SalesPricesFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Action 1772553762 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filter</source>
+          <target state="translated">Filtre</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Action SalesPricesFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2209021037 - Action 3383493608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source>
+          <target state="translated">Traitement</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Sales Prices ESK - Action Category_Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2669794926 - Action 1421837247 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2669794926">
+          <source>Définir comment établir des accords de prix de vente. Ces prix de vente peuvent être pour des clients , pour un groupe de clients, pour tous les clients ou pour une campagne.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Campaign Card - Action Sales &amp;Prices ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2669794926 - Action 1421837247 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2669794926">
+          <source>Sales &amp;Prices</source>
+          <target state="translated">Prix vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Campaign Card - Action Sales &amp;Prices ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2669794926 - Action 383769125 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2669794926">
+          <source>Sales &amp;Line Discounts</source>
+          <target state="translated">Remise ligne vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Campaign Card - Action Sales &amp;Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3705678920 - Action 1421837247 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3705678920">
+          <source>Définir comment établir des accords de prix de vente. Ces prix de vente peuvent être pour des clients , pour un groupe de clients, pour tous les clients ou pour une campagne.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Campaign List - Action Sales &amp;Prices ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3705678920 - Action 1421837247 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3705678920">
+          <source>Sales &amp;Prices</source>
+          <target state="translated">Prix vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Campaign List - Action Sales &amp;Prices ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3705678920 - Action 383769125 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3705678920">
+          <source>Sales &amp;Line Discounts</source>
+          <target state="translated">Remise ligne vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Campaign List - Action Sales &amp;Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2860447111 - Action 3192453360 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>View or set up different discounts for items that you sell to the customer. An item discount is automatically granted on invoice lines when the specified criteria are met, such as customer, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card ESK - Action Prices_LineDiscountsESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2860447111 - Action 3192453360 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Line Discounts</source>
+          <target state="translated">Remises ligne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card ESK - Action Prices_LineDiscountsESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2860447111 - Action 434693270 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>View or set up different prices for items that you sell to the selected customer. An item price is automatically granted on invoice lines when the specified criteria are met, such as customer, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card ESK - Action Prices_PricesESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2860447111 - Action 434693270 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Prices</source>
+          <target state="translated">Prix</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card ESK - Action Prices_PricesESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4054981898 - Action 652218911 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 431556997">
+          <source>View the sales line discounts that are available. These discount agreements can be for individual customers, for a group of customers, for all customers or for a campaign.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Disc. Groups ESK - Action LineDiscountsESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4054981898 - Action 652218911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 431556997">
+          <source>Sales &amp;Line Discounts</source>
+          <target state="translated">Re&amp;mises ligne vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Disc. Groups ESK - Action LineDiscountsESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2584574221 - Action 3192453360 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2901867346">
+          <source>View or set up different discounts for items that you sell to the customer. An item discount is automatically granted on invoice lines when the specified criteria are met, such as customer, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer List ESK - Action Prices_LineDiscountsESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2584574221 - Action 3192453360 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2901867346">
+          <source>Line Discounts</source>
+          <target state="translated">Remises ligne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer List ESK - Action Prices_LineDiscountsESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2584574221 - Action 434693270 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2901867346">
+          <source>View or set up different prices for items that you sell to the selected customer. An item price is automatically granted on invoice lines when the specified criteria are met, such as customer, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer List ESK - Action Prices_PricesESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2584574221 - Action 434693270 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2901867346">
+          <source>Prices</source>
+          <target state="translated">Prix</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer List ESK - Action Prices_PricesESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1987285820 - Action 1780853613 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3728815471">
+          <source>Define how to set up sales price agreements. These sales prices can be for individual customers, for a group of customers, for all customers, or for a campaign.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Price Groups ESK - Action PricesESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1987285820 - Action 1780853613 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3728815471">
+          <source>Sales &amp;Prices</source>
+          <target state="translated">&amp;Prix vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Price Groups ESK - Action PricesESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3376085800 - Action 3333496164 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Set up sales discounts for the item. An item discount is automatically granted on invoice lines when the specified criteria are met, such as customer, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Card ESK - Action Set Special Discounts ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3376085800 - Action 3333496164 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Sales Discounts ESK</source>
+          <target state="translated">Remises vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Card ESK - Action Set Special Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3376085800 - Action 315080348 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Set up sales prices for the item. An item price is automatically granted on invoice lines when the specified criteria are met, such as customer, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Card ESK - Action Set Special Prices ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3376085800 - Action 315080348 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Sales Prices ESK</source>
+          <target state="translated">Prix vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Card ESK - Action Set Special Prices ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3376085800 - Action 1054615442 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Set up purchase discounts for the item. An item discount is automatically granted on invoice lines when the specified criteria are met, such as vendor, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Card ESK - Action Action85ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3376085800 - Action 1054615442 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Purchase Discounts</source>
+          <target state="translated">Remises achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Card ESK - Action Action85ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3376085800 - Action 2262762079 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Set up purchase prices for the item. An item price is automatically granted on invoice lines when the specified criteria are met, such as vendor, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Card ESK - Action Action86ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3376085800 - Action 2262762079 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Purchase Prices</source>
+          <target state="translated">Prix achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Card ESK - Action Action86ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 658117001 - Action 2614941367 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 986584982">
+          <source>View the sales line discounts that are available. These discount agreements can be for individual customers, for a group of customers, for all customers or for a campaign.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Disc. Groups ESK - Action Sales Line Discounts ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 658117001 - Action 2614941367 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 986584982">
+          <source>Sales &amp;Line Discounts</source>
+          <target state="translated">Re&amp;mises ligne vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Disc. Groups ESK - Action Sales Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2656559198 - Action 3192453360 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Set up sales discounts for the selected item. An item discount is automatically granted on invoice lines when the specified criteria are met, such as customer, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item List ESK - Action Prices_LineDiscountsESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2656559198 - Action 3192453360 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Sales Discounts</source>
+          <target state="translated">Remises vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item List ESK - Action Prices_LineDiscountsESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2656559198 - Action 434693270 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Set up sales prices for the selected item. An item price is automatically used on invoice lines when the specified criteria are met, such as customer, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item List ESK - Action Prices_PricesESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2656559198 - Action 434693270 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Sales Prices</source>
+          <target state="translated">Prix vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item List ESK - Action Prices_PricesESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2656559198 - Action 3333496164 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Set up purchase discounts for the item. An item discount is automatically granted on invoice lines when the specified criteria are met, such as vendor, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item List ESK - Action Set Special Discounts ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2656559198 - Action 3333496164 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Purchase Discounts</source>
+          <target state="translated">Remises achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item List ESK - Action Set Special Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2656559198 - Action 315080348 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Set up purchase prices for the item. An item price is automatically granted on invoice lines when the specified criteria are met, such as vendor, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item List ESK - Action Set Special Prices ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2656559198 - Action 315080348 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Purchase Prices</source>
+          <target state="translated">Prix achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item List ESK - Action Set Special Prices ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 185465257 - Action 3923753609 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2341912694">
+          <source>Define purchase price agreements with vendors for specific items.</source>
+          <target state="translated">Définissez les accords de prix d’achat avec des fournisseurs pour des articles spécifiques.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Vendor Catalog ESK - Action Purch. &amp;PricesESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 185465257 - Action 3923753609 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2341912694">
+          <source>Purch. &amp;Prices</source>
+          <target state="translated">Pri&amp;x achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Vendor Catalog ESK - Action Purch. &amp;PricesESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 185465257 - Action 2178701003 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2341912694">
+          <source>Define purchase line discounts with vendors. For example, you may get for a line discount if you buy items from a vendor in large quantities.</source>
+          <target state="translated">Définissez des remises ligne achat avec des fournisseurs. Par exemple, vous pouvez obtenir une remise ligne si vous achetez des articles en grandes quantités auprès d'un fournisseur.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Vendor Catalog ESK - Action Purch. Line &amp;DiscountsESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 185465257 - Action 2178701003 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2341912694">
+          <source>Purch. Line &amp;Discounts</source>
+          <target state="translated">&amp;Remises ligne achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Vendor Catalog ESK - Action Purch. Line &amp;DiscountsESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1866002830 - Action 230598095 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>Set up different discounts for items that you sell to the customer. An item discount is automatically granted on invoice lines when the specified criteria are met, such as customer, quantity, or ending date.</source>
+          <target state="translated">Paramétrez des remises différentes pour les articles que vous vendez au client. Une remise article est automatiquement affectée sur les lignes facture lorsque les critères spécifiés sont satisfaits, par exemple le client, la quantité ou la date de fin.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor Role CenterESK - Action Line Discounts ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1866002830 - Action 230598095 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>&amp;Line Discounts</source>
+         <target state="translated">&amp;Remises ligne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor Role CenterESK - Action Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1866002830 - Action 2540957749 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>Set up different prices for items that you sell to the customer. An item price is automatically granted on invoice lines when the specified criteria are met, such as customer, quantity, or ending date.</source>
+          <target state="translated">Paramétrez des prix différents pour les articles que vous vendez au client. Un prix article est automatiquement affecté sur les lignes facture lorsque les critères spécifiés sont satisfaits, par exemple le client, la quantité ou la date de fin.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor Role CenterESK - Action Prices ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1866002830 - Action 2540957749 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>&amp;Prices</source>
+         <target state="translated">&amp;Prix</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor Role CenterESK - Action Prices ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1843660047 - Action 2614941367 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1843660047">
+          <source>View or edit sales line discounts that you grant when certain conditions are met, such as customer, quantity, or ending date. The discount agreements can be for individual customers, for a group of customers, for all customers or for a campaign.</source>
+          <target state="translated">Affichez ou modifiez les remises ligne vente que vous octroyez lorsque certaines conditions sont respectées, par exemple client, quantité ou date de fin. Les accords de remise peuvent concerner des clients particuliers, un groupe de clients, tous les clients ou une campagne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales &amp; Relationship Mgr. RC - Action Sales Line Discounts ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1843660047 - Action 2614941367 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1843660047">
+          <source>Sales Line &amp;Discounts</source>
+          <target state="translated">&amp;Remises ligne vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales &amp; Relationship Mgr. RC - Action Sales Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1843660047 - Action 2209021037 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1843660047">
+          <source>Define how to set up sales price agreements. These sales prices can be for individual customers, for a group of customers, for all customers, or for a campaign.</source>
+          <target state="translated">Définit de quelle manière paramétrer les accords de prix de vente. Ces prix de vente peuvent concerner des clients particuliers, un groupe de clients, tous les clients ou une campagne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales &amp; Relationship Mgr. RC - Action Sales Prices ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1843660047 - Action 2209021037 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1843660047">
+          <source>Sales &amp;Prices</source>
+          <target state="translated">&amp;Prix vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales &amp; Relationship Mgr. RC - Action Sales Prices ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3540437152 - Action 1421837247 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3540437152">
+          <source>Define how to set up sales price agreements. These sales prices can be for individual customers, for a group of customers, for all customers, or for a campaign.</source>
+          <target state="translated">Définit de quelle manière paramétrer les accords de prix de vente. Ces prix de vente peuvent concerner des clients particuliers, un groupe de clients, tous les clients ou une campagne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Manager Role Center - Action Sales &amp;Prices ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3540437152 - Action 1421837247 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3540437152">
+          <source>Sales &amp;Prices</source>
+          <target state="translated">&amp;Prix vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Manager Role Center - Action Sales &amp;Prices ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3540437152 - Action 2614941367 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3540437152">
+          <source>View or edit sales line discounts that you grant when certain conditions are met, such as customer, quantity, or ending date. The discount agreements can be for individual customers, for a group of customers, for all customers or for a campaign.</source>
+          <target state="translated">Affichez ou modifiez les remises ligne vente que vous octroyez lorsque certaines conditions sont respectées, par exemple client, quantité ou date de fin. Les accords de remise peuvent concerner des clients particuliers, un groupe de clients, tous les clients ou une campagne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Manager Role Center - Action Sales Line Discounts ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3540437152 - Action 2614941367 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3540437152">
+          <source>Sales Line &amp;Discounts</source>
+          <target state="translated">&amp;Remises ligne vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Manager Role Center - Action Sales Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2589579403 - Action 2540957749 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2589579403">
+          <source>View or edit special sales prices that you grant when certain conditions are met, such as customer, quantity, or ending date. The price agreements can be for individual customers, for a group of customers, for all customers or for a campaign.</source>
+          <target state="translated">Affichez ou modifiez des prix vente spéciaux que vous octroyez lorsque certaines conditions sont respectées, par exemple client, quantité ou date de fin. Les accords de prix peuvent concerner des clients particuliers, un groupe de clients, tous les clients ou une campagne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Small Business Owner RC - Action Prices ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2589579403 - Action 2540957749 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2589579403">
+          <source>Sales P&amp;rices</source>
+          <target state="translated">Prix ven&amp;te</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Small Business Owner RC - Action Prices ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2589579403 - Action 2614941367 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2589579403">
+          <source>View the sales line discounts that are available. These discount agreements can be for individual customers, for a group of customers, for all customers or for a campaign.</source>
+          <target state="translated">Affichez les remises de ligne de vente qui sont disponibles. Ces accords de remise peuvent concerner des clients particuliers, un groupe de clients, tous les clients ou une campagne.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Small Business Owner RC - Action Sales Line Discounts ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2589579403 - Action 2614941367 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2589579403">
+          <source>Sales &amp;Line Discounts</source>
+          <target state="translated">Re&amp;mises ligne vente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Small Business Owner RC - Action Sales Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1167016511 - Action 1780853613 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4055858012">
+          <source>View or set up different prices for items that you buy from the vendor. An item price is automatically granted on invoice lines when the specified criteria are met, such as vendor, quantity, or ending date.</source>
+          <target state="translated">Affichez ou paramétrez des prix différents pour les articles que vous achetez au fournisseur. Un prix article est automatiquement affecté sur les lignes facture lorsque les critères spécifiés sont satisfaits, par exemple le fournisseur, la quantité ou la date de fin.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Card ESK - Action PricesESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1167016511 - Action 1780853613 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4055858012">
+          <source>Prices</source>
+          <target state="translated">Prix</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Card ESK - Action PricesESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1167016511 - Action 230598095 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4055858012">
+          <source>View or set up different discounts for items that you buy from the vendor. An item discount is automatically granted on invoice lines when the specified criteria are met, such as vendor, quantity, or ending date.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Card ESK - Action Line Discounts ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1167016511 - Action 230598095 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4055858012">
+          <source>Line Discounts</source>
+          <target state="translated">Remises ligne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Card ESK - Action Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3011564769 - Action 1756668523 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1571666526">
+          <source>Define purchase line discounts with vendors. For example, you may get for a line discount if you buy items from a vendor in large quantities.</source>
+          <target state="translated">Définissez des remises ligne achat avec des fournisseurs. Par exemple, vous pouvez obtenir une remise ligne si vous achetez des articles en grandes quantités auprès d'un fournisseur.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Item Catalog ESK - Action P&amp;urch. Line DiscountsESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3011564769 - Action 1756668523 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1571666526">
+          <source>P&amp;urch. Line Discounts</source>
+          <target state="translated">&amp;Remises ligne achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Item Catalog ESK - Action P&amp;urch. Line DiscountsESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3011564769 - Action 145429139 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1571666526">
+          <source>Define purchase price agreements with vendors for specific items.</source>
+          <target state="translated">Définissez les accords de prix d’achat avec des fournisseurs pour des articles spécifiques.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Item Catalog ESK - Action Purch. PricesESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3011564769 - Action 145429139 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1571666526">
+          <source>Purch. Prices</source>
+          <target state="translated">Prix achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Item Catalog ESK - Action Purch. PricesESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 79943434 - Action 1275015025 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2046133125">
+          <source>Define purchase line discounts with vendors. For example, you may get for a line discount if you buy items from a vendor in large quantities.</source>
+          <target state="translated">Définissez des remises ligne achat avec des fournisseurs. Par exemple, vous pouvez obtenir une remise ligne si vous achetez des articles en grandes quantités auprès d'un fournisseur.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Item List ESK - Action Purch. Line DiscountsESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 79943434 - Action 1275015025 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2046133125">
+          <source>Purch. Line Discounts</source>
+          <target state="translated">Remises ligne achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Item List ESK - Action Purch. Line DiscountsESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 79943434 - Action 145429139 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2046133125">
+          <source>Define purchase price agreements with vendors for specific items.</source>
+          <target state="translated">Définissez les accords de prix d’achat avec des fournisseurs pour des articles spécifiques.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Item List ESK - Action Purch. PricesESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 79943434 - Action 145429139 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2046133125">
+          <source>Purch. Prices</source>
+          <target state="translated">Prix achat</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor Item List ESK - Action Purch. PricesESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1470797509 - Action 1780853613 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4194195770">
+          <source>View or set up different prices for items that you buy from the vendor. An item price is automatically granted on invoice lines when the specified criteria are met, such as vendor, quantity, or ending date.</source>
+          <target state="translated">Affichez ou paramétrez des prix différents pour les articles que vous achetez au fournisseur. Un prix article est automatiquement affecté sur les lignes facture lorsque les critères spécifiés sont satisfaits, par exemple le fournisseur, la quantité ou la date de fin.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor List ESK - Action PricesESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1470797509 - Action 1780853613 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4194195770">
+          <source>Prices</source>
+          <target state="translated">Prix</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor List ESK - Action PricesESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1470797509 - Action 230598095 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4194195770">
+          <source>View or set up different discounts for items that you buy from the vendor. An item discount is automatically granted on invoice lines when the specified criteria are met, such as vendor, quantity, or ending date.</source>
+          <target state="translated">Affichez ou configurez des remises différentes pour les articles que vous achetez au fournisseur. Une remise article est automatiquement affecté sur les lignes facture lorsque les critères spécifiés sont satisfaits, par exemple le fournisseur, la quantité ou la date de fin.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor List ESK - Action Line Discounts ESK - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1470797509 - Action 230598095 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4194195770">
+          <source>Line Discounts</source>
+          <target state="translated">Remises ligne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Vendor List ESK - Action Line Discounts ESK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2516446732 - EnumValue 2572667290 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All Customers</source>
+          <target state="translated">Tous les clients</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Discount Type ESK - EnumValue All Customers - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2516446732 - EnumValue 2611991338 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Campaign</source>
+          <target state="translated">Campagne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Discount Type ESK - EnumValue Campaign - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2516446732 - EnumValue 1994964448 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer</source>
+          <target state="translated">Client</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Discount Type ESK - EnumValue Customer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2516446732 - EnumValue 273731812 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Disc. Group</source>
+          <target state="translated">Groupe rem. client</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Discount Type ESK - EnumValue Customer Disc. Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2674820253 - EnumValue 2572667290 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All Customers</source>
+          <target state="translated">Tous les clients</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Discount Type Page ESK - EnumValue All Customers - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2674820253 - EnumValue 2611991338 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Campaign</source>
+          <target state="translated">Campagne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Discount Type Page ESK - EnumValue Campaign - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2674820253 - EnumValue 1994964448 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer</source>
+          <target state="translated">Client</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Discount Type Page ESK - EnumValue Customer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2674820253 - EnumValue 273731812 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Disc. Group</source>
+          <target state="translated">Groupe rem. client</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Discount Type Page ESK - EnumValue Customer Disc. Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2674820253 - EnumValue 3371220206 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source> </source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Discount Type Page ESK - EnumValue None - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1898505540 - EnumValue 3276313895 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Line Discount Type Page - EnumValue Item - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1898505540 - EnumValue 3154493835 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item Discount Group</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Line Discount Type Page - EnumValue Item Disc. Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1898505540 - EnumValue 3371220206 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source> </source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Line Discount Type Page - EnumValue None - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 36143165 - EnumValue 2572667290 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All Customers</source>
+          <target state="translated">Tous les clients</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Price Type Page ESK - EnumValue All Customers - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 36143165 - EnumValue 2611991338 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Campaign</source>
+          <target state="translated">Campagne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Price Type Page ESK - EnumValue Campaign - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 36143165 - EnumValue 1994964448 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer</source>
+          <target state="translated">Client</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Price Type Page ESK - EnumValue Customer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 36143165 - EnumValue 2725149570 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Price Group</source>
+          <target state="translated">Groupe prix client</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Price Type Page ESK - EnumValue Customer Price Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 36143165 - EnumValue 3371220206 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source> </source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Sales Price Type Page ESK - EnumValue None - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="EnumExtension 685620016 - EnumValue 1503895267 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Enum 685620016">
+          <source>Price Calculation ESK"</source>
+          <target state="translated">Calcul prix Eskape</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">EnumExtension Price Calculation Handler - EnumValue Price Calculation ESK - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
